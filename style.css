@@ -1,0 +1,245 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  color: #fff;
+  background:
+    radial-gradient(circle at top, #512080 0%, transparent 45%),
+    linear-gradient(160deg, #10091d, #211033 55%, #090611);
+  padding: 30px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 27px;
+  margin: 12px 0;
+  letter-spacing: 1px;
+  text-shadow: 0 0 18px #c46cff;
+}
+
+.container > p {
+  color: #cbbbdc;
+  font-size: 14px;
+}
+
+.result {
+  margin: 28px 0 22px;
+  padding: 18px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(220,170,255,0.3);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+}
+
+#work-image {
+  width: 100%;
+  min-height: 180px;
+  max-height: 430px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #170d24;
+  font-size: 65px;
+}
+
+#work-image img {
+  display: block;
+  width: 100%;
+  max-height: 430px;
+  object-fit: contain;
+}
+
+#work-title {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 18px 0 10px;
+  overflow-wrap: anywhere;
+}
+
+#work-actress {
+  color: #d4c3e4;
+  font-size: 14px;
+}
+
+#work-link {
+  display: block;
+  margin-top: 18px;
+  padding: 15px;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(90deg, #e52b68, #a52bdb);
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 5px 20px rgba(229,43,104,0.3);
+}
+
+#gacha-button {
+  width: 100%;
+  padding: 19px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #ffcf40, #ff9d27);
+  color: #281400;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 25px rgba(255,180,40,0.35);
+}
+
+#gacha-button:active {
+  transform: scale(0.97);
+}
+
+#gacha-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+#draw-count {
+  margin-top: 18px;
+  color: #b9a8cb;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 22px 12px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .result {
+    padding: 12px;
+  }
+}
+
+/* ガチャ結果エリアの高さを固定 */
+.result {
+  display: flex;
+  flex-direction: column;
+}
+
+#work-image {
+  height: 300px;
+  flex-shrink: 0;
+}
+
+#work-title {
+  height: 58px;
+  min-height: 58px;
+  max-height: 58px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+#work-actress {
+  height: 22px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+#work-link {
+  flex-shrink: 0;
+}
+
+/* 結果カード全体の高さを完全固定 */
+.result {
+  height: 540px;
+  min-height: 540px;
+  max-height: 540px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#work-image {
+  flex: 0 0 300px;
+  height: 300px;
+  min-height: 300px;
+  max-height: 300px;
+}
+
+#work-title {
+  flex: 0 0 58px;
+  height: 58px;
+  min-height: 58px;
+  max-height: 58px;
+}
+
+#work-actress {
+  flex: 0 0 22px;
+  height: 22px;
+  min-height: 22px;
+  max-height: 22px;
+}
+
+#work-link {
+  flex-shrink: 0;
+}
+
+/* パッケージ画像を切らずに全体表示 */
+#work-image {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#work-image img {
+  width: 100%;
+  height: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+/* 出演者欄を非表示にして画像を拡大 */
+#work-actress {
+  display: none;
+}
+
+#work-image {
+  flex: 0 0 400px;
+  height: 400px;
+  min-height: 400px;
+  max-height: 400px;
+}
+
+#work-image img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* 画像拡大に合わせてカードも広げる */
+.result {
+  height: 640px;
+  min-height: 640px;
+  max-height: 640px;
+  overflow: visible;
+}
+
+#work-link {
+  display: block;
+  flex-shrink: 0;
+  margin-bottom: 10px;
+}
