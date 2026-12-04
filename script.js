@@ -11,7 +11,7 @@ const countArea = document.getElementById("draw-count");
 button.disabled = true;
 button.textContent = "作品データ読み込み中...";
 
-fetch("works.json")
+fetch("works.json?v=10090")
   .then(response => {
     if (!response.ok) throw new Error("作品データを読み込めません");
     return response.json();
