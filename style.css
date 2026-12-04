@@ -254,3 +254,60 @@ h1 {
   margin-top: 0;
 }
 
+
+/* 作品リンクとガチャボタンの間隔 */
+#work-link {
+  margin-bottom: 12px;
+}
+
+#gacha-button {
+  margin-top: 0;
+}
+
+/* 最終調整：ボタンの間隔と枠内への収まり */
+#work-link {
+  margin-bottom: 16px;
+}
+
+#gacha-button {
+  margin-top: 0;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* 薄紫の作品枠とガチャボタンを枠内に収める */
+.result {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+#gacha-button {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 0;
+}
+
+/* 作品枠の高さを中身に合わせる */
+.result {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+/* ガチャボタンの間隔と横幅は維持 */
+#work-link {
+  margin-bottom: 16px;
+}
+
+#gacha-button {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
