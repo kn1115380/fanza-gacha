@@ -243,3 +243,14 @@ h1 {
   flex-shrink: 0;
   margin-bottom: 10px;
 }
+
+/* 作品を見るとガチャボタンの間隔を縮める */
+#work-link {
+  margin-bottom: 0;
+  margin-top: 8px;
+}
+
+#gacha-button {
+  margin-top: 0;
+}
+
